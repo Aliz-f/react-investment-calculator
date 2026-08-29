@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+  --breakpoint-xl: 1440px;
+
+  --color-forest: #010E0A;
+  --color-white-green: #12BE80;
+  --color-green-3: #0E9464;
+  --color-true-blue: #2D68C4;
+
+  --font-sans: "Poppins", sans-serif;
+}
